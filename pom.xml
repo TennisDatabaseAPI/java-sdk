@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.tennisdatabaseapi</groupId>
+    <artifactId>tennisdatabaseapi-java</artifactId>
+    <version>1.0.1</version>
+    <packaging>jar</packaging>
+
+    <name>Tennis Database API for Java</name>
+    <description>Java client for the Tennis Database API: tennis results since 1877, live scores, fixtures, rankings, Elo, serve and return statistics, point by point, draws and head to head.</description>
+    <url>https://tennisdatabaseapi.com</url>
+
+    <licenses>
+        <license>
+            <name>MIT License</name>
+            <url>https://opensource.org/licenses/MIT</url>
+        </license>
+    </licenses>
+    <organization>
+        <name>Tennis Database API</name>
+        <url>https://tennisdatabaseapi.com</url>
+    </organization>
+    <developers>
+        <developer>
+            <name>Tennis Database API</name>
+            <organization>Tennis Database API</organization>
+            <organizationUrl>https://tennisdatabaseapi.com</organizationUrl>
+        </developer>
+    </developers>
+    <scm>
+        <url>https://github.com/TennisDatabaseAPI/java-sdk</url>
+        <connection>scm:git:https://github.com/TennisDatabaseAPI/java-sdk.git</connection>
+        <developerConnection>scm:git:https://github.com/TennisDatabaseAPI/java-sdk.git</developerConnection>
+    </scm>
+    <issueManagement>
+        <system>GitHub</system>
+        <url>https://github.com/TennisDatabaseAPI/java-sdk/issues</url>
+    </issueManagement>
+
+    <properties>
+        <maven.compiler.release>11</maven.compiler.release>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    </properties>
+
+    <dependencies>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>5.10.2</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.2.5</version>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-source-plugin</artifactId>
+                <version>3.3.0</version>
+                <executions><execution><id>attach-sources</id><goals><goal>jar-no-fork</goal></goals></execution></executions>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-javadoc-plugin</artifactId>
+                <version>3.6.3</version>
+                <configuration><doclint>none</doclint></configuration>
+                <executions><execution><id>attach-javadocs</id><goals><goal>jar</goal></goals></execution></executions>
+            </plugin>
+        </plugins>
+    </build>
+</project>
